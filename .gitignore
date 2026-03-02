@@ -1,0 +1,94 @@
+# -----------------------------------
+# Python
+# -----------------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py[cod]
+*.so
+
+# Virtual Environment
+jobenv/
+.env/
+.env.*
+.jobenv/
+env/
+
+# -----------------------------------
+# Environment Variables / Secrets
+# -----------------------------------
+.env
+.env.local
+.env.development
+.env.production
+*.env
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# -----------------------------------
+# IDE Files
+# -----------------------------------
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# -----------------------------------
+# OS Files
+# -----------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -----------------------------------
+# Logs
+# -----------------------------------
+*.log
+logs/
+
+# -----------------------------------
+# Testing / Coverage
+# -----------------------------------
+.coverage
+htmlcov/
+.pytest_cache/
+
+# -----------------------------------
+# Jupyter
+# -----------------------------------
+.ipynb_checkpoints
+
+# -----------------------------------
+# Temporary Files
+# -----------------------------------
+*.tmp
+*.bak
+*.swp
+
+# -----------------------------------
+# Build / Distribution
+# -----------------------------------
+build/
+dist/
+*.egg-info/
+
+# -----------------------------------
+# Local Databases (if added later)
+# -----------------------------------
+*.db
+*.sqlite3
+
+# -----------------------------------
+# Model files (if you add local models)
+# -----------------------------------
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# -----------------------------------
+# Cache directories
+# -----------------------------------
+.cache/

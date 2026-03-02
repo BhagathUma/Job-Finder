@@ -1,0 +1,6 @@
+streamlit
+langchain
+langchain-groq
+pdfplumber
+requests
+python-dotenv
